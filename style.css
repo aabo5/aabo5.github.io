@@ -319,7 +319,7 @@ body.crt-active {
 
 /* ASCII Logo in Hero */
 .ascii-logo {
-    font-size: 10px;
+    font-size: clamp(3px, 0.8vw, 10px);
     line-height: 1.1;
     white-space: pre;
     color: var(--text-highlight);
@@ -954,44 +954,61 @@ body.crt-active {
 
 @media (max-width: 768px) {
     body {
-        padding-top: 90px;
-        /* Account for wrapped header */
+        padding-top: 82px;
+        padding-bottom: 0; /* Remove fixed footer spacing */
     }
 
+    /* CSS Grid Header layout to split logo/CV and nav into two clean rows */
     .sys-header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto;
         height: auto;
-        flex-direction: column;
-        padding: 10px 16px;
+        padding: 8px 16px;
         gap: 8px;
     }
 
+    .header-left {
+        grid-column: 1;
+        grid-row: 1;
+        display: flex;
+        align-items: center;
+    }
+
+    .sys-logo {
+        font-size: 13px;
+    }
+
+    .header-right {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        border-top: none;
+        padding-top: 0;
+        width: auto;
+    }
+
     .sys-nav {
-        flex-wrap: wrap;
+        grid-column: 1 / span 2;
+        grid-row: 2;
+        display: flex;
         justify-content: center;
+        border-top: 1px dashed var(--border-dim);
+        padding-top: 6px;
         width: 100%;
         gap: 6px;
     }
 
     .nav-item {
-        font-size: 12px;
-        padding: 1px 6px;
-    }
-
-    .header-right {
-        width: 100%;
-        justify-content: space-between;
-        border-top: 1px dashed var(--border-dim);
-        padding-top: 6px;
+        font-size: 11px;
+        padding: 2px 4px;
     }
 
     .page-layout {
         gap: 24px;
         padding: 12px var(--gutter);
-    }
-
-    .ascii-logo {
-        font-size: 6px;
-        /* Shrink ASCII art */
     }
 
     .flex-row-layout {
@@ -1007,6 +1024,23 @@ body.crt-active {
     .profile-frame {
         width: 160px;
         height: 160px;
+    }
+
+    .status-tags {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        width: auto;
+    }
+
+    .tag {
+        width: auto;
+    }
+
+    .section-title {
+        font-size: 18px;
+        margin-bottom: 12px;
     }
 
     .core-modules-grid {
@@ -1029,12 +1063,73 @@ body.crt-active {
         gap: 16px;
     }
 
+    /* Card sizing optimizations */
+    .card-body {
+        padding: 16px;
+    }
+
+    .card-header {
+        height: 32px;
+        padding: 0 12px;
+    }
+
+    .card-title {
+        font-size: 11px;
+    }
+
+    /* Experience entry stack */
+    .log-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .log-role {
+        font-size: 14px;
+    }
+
+    /* Diagnostics stats bar styling */
+    .diag-bar-row {
+        gap: 6px;
+    }
+
+    .diag-bar-row span {
+        font-size: 10px;
+    }
+
+    /* Terminal optimizations */
+    .terminal-input-bar {
+        padding: 10px 12px;
+    }
+
+    .terminal-prompt {
+        font-size: 12px;
+        margin-right: 8px;
+    }
+
+    #terminal-input {
+        font-size: 12px;
+    }
+
+    .terminal-history-container {
+        font-size: 12px;
+        padding: 12px;
+        height: 220px;
+    }
+
+    /* Static footer layout on mobile to prevent viewport/keyboard overlap */
     .sys-footer {
+        position: static;
         flex-direction: column;
         height: auto;
-        padding: 8px 16px;
-        gap: 4px;
+        padding: 12px 16px;
+        gap: 8px;
         text-align: center;
+        border-top: 2px solid var(--border-color);
+    }
+
+    .footer-left {
+        justify-content: center;
     }
 
     .footer-center {
@@ -1044,10 +1139,43 @@ body.crt-active {
     .footer-right {
         order: 3;
         width: 100%;
-        justify-content: space-between;
+        justify-content: center;
+        gap: 16px;
     }
 
     .hidden-mobile {
         display: none !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .sys-header .sys-clock {
+        display: none !important;
+    }
+
+    .card-body {
+        padding: 12px !important;
+    }
+
+    .card-header {
+        padding: 0 10px !important;
+        height: 30px !important;
+    }
+
+    .status-tags {
+        gap: 4px !important;
+    }
+
+    .tag {
+        font-size: 10px !important;
+        padding: 2px 4px !important;
+    }
+
+    .terminal-prompt {
+        font-size: 11px !important;
+    }
+
+    #terminal-input {
+        font-size: 11px !important;
     }
 }
