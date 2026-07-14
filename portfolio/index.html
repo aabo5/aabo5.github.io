@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Abdelfatah Alhoot - Software Engineering Portfolio. Retro-terminal aesthetic with pixel-art influences.">
+    <meta name="keywords"
+        content="Abdelfatah Alhoot, Software Engineer, Portfolio, Terminal Portfolio, Retro Theme, Python, Java, C, Machine Learning">
+    <meta name="author" content="Abdelfatah M. A. Alhoot">
+    <title>ALHOOT_OS_V1.1 | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- WebGL CRT Shader Canvas -->
+    <div id="crt-shader-container" class="crt-overlay-wrapper pointer-events-none">
+        <canvas id="shader-canvas-crt"></canvas>
+    </div>
+
+    <div class="crt-static-overlay pointer-events-none"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="sys-header screen-flicker">
+        <div class="header-left">
+            <span class="sys-logo glow-sm">&gt; ABDELFATAH_PORTFOLIO_V1.1</span>
+        </div>
+        <nav class="sys-nav">
+            <a href="#about" class="nav-item">[ ABOUT ME ]</a>
+            <a href="#projects" class="nav-item">[ PROJECTS ]</a>
+            <a href="#experience" class="nav-item">[ EXPERIENCE ]</a>
+            <a href="#terminal" class="nav-item active">[ TERMINAL ]</a>
+        </nav>
+        <div class="header-right">
+            <a href="resume/resume.pdf" download class="ctrl-btn download-btn">[ DOWNLOAD_CV ]</a>
+            <span class="sys-clock">
+                <i class="far fa-clock"></i>
+                <span id="system-clock">00:00:00</span>
+            </span>
+        </div>
+    </header>
+
+    <!-- Main Console Canvas -->
+    <main class="page-layout">
+
+        <!-- Hero Section -->
+        <section class="hero-section text-center">
+            <pre class="ascii-logo glow-sm">
+
+   ░███    ░████████   ░███████   ░██████████ ░██         ░██████████   ░███    ░██████████   ░███    ░██     ░██       ░███    ░██         ░██     ░██   ░██████     ░██████   ░██████████
+  ░██░██   ░██    ░██  ░██   ░██  ░██         ░██         ░██          ░██░██       ░██      ░██░██   ░██     ░██      ░██░██   ░██         ░██     ░██  ░██   ░██   ░██   ░██      ░██    
+ ░██  ░██  ░██    ░██  ░██    ░██ ░██         ░██         ░██         ░██  ░██      ░██     ░██  ░██  ░██     ░██     ░██  ░██  ░██         ░██     ░██ ░██     ░██ ░██     ░██     ░██    
+░█████████ ░████████   ░██    ░██ ░█████████  ░██         ░█████████ ░█████████     ░██    ░█████████ ░██████████    ░█████████ ░██         ░██████████ ░██     ░██ ░██     ░██     ░██    
+░██    ░██ ░██     ░██ ░██    ░██ ░██         ░██         ░██        ░██    ░██     ░██    ░██    ░██ ░██     ░██    ░██    ░██ ░██         ░██     ░██ ░██     ░██ ░██     ░██     ░██    
+░██    ░██ ░██     ░██ ░██   ░██  ░██         ░██         ░██        ░██    ░██     ░██    ░██    ░██ ░██     ░██    ░██    ░██ ░██         ░██     ░██  ░██   ░██   ░██   ░██      ░██    
+░██    ░██ ░█████████  ░███████   ░██████████ ░██████████ ░██        ░██    ░██     ░██    ░██    ░██ ░██     ░██    ░██    ░██ ░██████████ ░██     ░██   ░██████     ░██████       ░██    
+                                                                                                                                                                                           
+                                                                                                                                                                                           
+                                                                                                                                                                                           
+            </pre>
+            <div class="terminal-card hero-prompt-box">
+                <div class="card-header">
+                    <span class="card-title">SYSTEM_DIAGNOSTICS</span>
+                    <div class="header-decor">
+                        <span class="decor-dot"></span>
+                        <span class="decor-dot"></span>
+                    </div>
+                </div>
+                <div class="card-body font-code-sm text-left">
+                    <p class="sys-log-line"><span class="text-secondary">&gt;</span> SYSTEM_INITIALIZED: <span
+                            class="text-highlight">TRUE</span></p>
+                    <p class="sys-log-line"><span class="text-secondary">&gt;</span> USER_AUTH: <span
+                            class="text-highlight">ABDELFATAH_AUTHORIZED</span></p>
+                    <p class="sys-log-line"><span class="text-secondary">&gt;</span> MAIN_FOCUS: <span
+                            class="text-highlight">ML / SYSTEMS_LEVEL / FULL-STACK</span></p>
+                    <div class="hero-typing-line">
+                        <span class="text-secondary">abdelfatah@alhoot_os:~$</span>
+                        <span id="hero-typing-text" class="terminal-cursor"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (System Window) -->
+        <section class="grid-section" id="about">
+            <div class="terminal-card full-width">
+                <div class="card-header">
+                    <span class="card-title">FILE_EXPLORER: /ROOT/ABOUT_ME.TXT</span>
+                    <div class="card-controls">
+                        <span>[ _ ]</span>
+                        <span class="close-btn">[ X ]</span>
+                    </div>
+                </div>
+                <div class="card-body flex-row-layout">
+                    <div class="profile-column">
+                        <div class="profile-frame">
+                            <img src="profile.jfif" alt="Abdelfatah Alhoot" class="profile-image">
+                        </div>
+                        <div class="status-tags mt-3">
+                            <span class="tag">[ CLASS: ENG_STUDENT ]</span>
+                            <span class="tag">[ LVL: 4TH_YEAR ]</span>
+                            <span class="tag">[ STATUS: ACTIVE ]</span>
+                        </div>
+                    </div>
+                    <div class="bio-column">
+                        <h2 class="section-title glow-sm">&gt; THE ENGINEER</h2>
+                        <p class="bio-text">
+                            I am a fourth-year Software Engineering student at Fatih Sultan Mehmet Vakif University with
+                            experience building full-stack desktop applications, ML-driven pipelines, and systems-level
+                            programs in Python, Java, C/C++, and SQL.
+                        </p>
+                        <p class="bio-text mt-2">
+                            My portfolio spans bias-detection ML models, multi-role sales management systems with SQL
+                            Server backends, data analysis pipelines, and low-level C game engines. Trilingual (Arabic,
+                            English, Turkish) with active leadership in international student organizations, I seek
+                            software engineering internships to contribute to production systems within a collaborative
+                            team.
+                        </p>
+
+                        <div class="core-modules-grid mt-4">
+                            <div class="module-box">
+                                <h4 class="module-title">&gt; CORE_COMPUTING</h4>
+                                <ul class="module-list">
+                                    <li>+ DATA SCIENCE & ML</li>
+                                    <li>+ DATABASES</li>
+                                    <li>+ OBJECT-ORIENTED PROGRAMMING</li>
+                                    <li>+ SYSTEMS PROGRAMMING</li>
+                                </ul>
+                            </div>
+                            <div class="module-box">
+                                <h4 class="module-title">&gt; LINGUAL_STACK</h4>
+                                <ul class="module-list">
+                                    <li>+ ARABIC (NATIVE)</li>
+                                    <li>+ ENGLISH (FLUENT)</li>
+                                    <li>+ TURKISH (PROFESSIONAL)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="grid-section" id="skills">
+            <div class="terminal-card full-width">
+                <div class="card-header">
+                    <span class="card-title">SYSTEM_RESOURCES: /ROOT/SKILLS.SYS</span>
+                    <div class="card-controls">
+                        <span>[ _ ]</span>
+                        <span class="close-btn">[ X ]</span>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h2 class="section-title text-center glow-sm uppercase mb-4">&gt; INSTALLED_COMPILERS_AND_LIBRARIES
+                    </h2>
+                    <div class="skills-wrapper">
+
+                        <div class="skills-category">
+                            <h3 class="category-header">[ LANGUAGES ]</h3>
+                            <div class="chips-container">
+                                <span class="skill-chip">Python</span>
+                                <span class="skill-chip">Java</span>
+                                <span class="skill-chip">C</span>
+                                <span class="skill-chip">C++</span>
+                                <span class="skill-chip">SQL</span>
+                                <span class="skill-chip">HTML</span>
+                                <span class="skill-chip">CSS</span>
+                                <span class="skill-chip">JAVASCRIPT</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="category-header">[ LIBRARIES &amp; FRAMEWORKS ]</h3>
+                            <div class="chips-container">
+                                <span class="skill-chip">pandas</span>
+                                <span class="skill-chip">NumPy</span>
+                                <span class="skill-chip">Matplotlib</span>
+                                <span class="skill-chip">seaborn</span>
+                                <span class="skill-chip">scikit-learn</span>
+                                <span class="skill-chip">scipy</span>
+                                <span class="skill-chip">PySide6</span>
+                                <span class="skill-chip">OpenCV <span
+                                        class="chip-sub text-secondary">(learning)</span></span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="category-header">[ DATABASES ]</h3>
+                            <div class="chips-container">
+                                <span class="skill-chip">SQL Server</span>
+                                <span class="skill-chip">MySQL</span>
+                                <span class="skill-chip">SQLite</span>
+                                <span class="skill-chip">ODBC Driver</span>
+                                <span class="skill-chip">Schema Design</span>
+                                <span class="skill-chip">Stored Procedures</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="category-header">[ ML &amp; DATA SCIENCE ]</h3>
+                            <div class="chips-container">
+                                <span class="skill-chip">Classification Models</span>
+                                <span class="skill-chip">NLP Preprocessing</span>
+                                <span class="skill-chip">Confidence Intervals</span>
+                                <span class="skill-chip">Hypothesis Testing (t-test, &chi;&sup2;)</span>
+                                <span class="skill-chip">Data Visualization</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="category-header">[ TOOLS &amp; PLATFORMS ]</h3>
+                            <div class="chips-container">
+                                <span class="skill-chip">Git / GitHub</span>
+                                <span class="skill-chip">VS Code</span>
+                                <span class="skill-chip">IntelliJ IDEA</span>
+                                <span class="skill-chip">PyInstaller</span>
+                                <span class="skill-chip">Figma</span>
+                                <span class="skill-chip">Canva</span>
+                                <span class="skill-chip">Linux (basic)</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="grid-section" id="projects">
+            <div class="section-divider">
+                <span class="divider-label glow-sm">FEATURED_PROJECT_REPOSITORY</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="terminal-card project-card">
+                    <div class="card-header">
+                        <span class="card-title">PRJ_01: BIAS_NEWS_DETECTOR.EXE</span>
+                        <span class="status-indicator completed">[ COMPLETED_2025 ]</span>
+                    </div>
+                    <div class="project-img-placeholder font-code-sm">
+                        <div class="ascii-art-icon">
+                            [ ML ]===[ NLP ]===[ BIAS ]
+                        </div>
+                    </div>
+                    <div class="card-body project-body">
+                        <h3 class="project-title">&gt; Bias Detection in News ML Classification</h3>
+                        <p class="project-desc">Engineered a machine learning pipeline to classify political bias in
+                            news articles using NLP preprocessing.</p>
+                        <ul class="project-bullets">
+                            <li>+ Preprocessing: tokenization, TF-IDF vectorization</li>
+                            <li>+ Trained multiple classifiers using scikit-learn on structured datasets</li>
+                            <li>+ Documented methodology in Jupyter Notebooks for transparency</li>
+                        </ul>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">#Python</span>
+                            <span class="tech-tag">#scikit-learn</span>
+                            <span class="tech-tag">#NLP</span>
+                            <span class="tech-tag">#pandas</span>
+                            <span class="tech-tag">#Jupyter</span>
+                        </div>
+                        <a href="https://github.com/aabo5/Bias-News-Detection" target="_blank" class="project-btn">[
+                            EXECUTE_RUN(GITHUB) ]</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="terminal-card project-card">
+                    <div class="card-header">
+                        <span class="card-title">PRJ_02: SALES_MANAGEMENT_SYS.EXE</span>
+                        <span class="status-indicator completed">[ COMPLETED_2025 ]</span>
+                    </div>
+                    <div class="project-img-placeholder font-code-sm">
+                        <div class="ascii-art-icon">
+                            [ SQL ]===[ DB_NORMAL ]===[ PYSIDE6 ]
+                        </div>
+                    </div>
+                    <div class="card-body project-body">
+                        <h3 class="project-title">&gt; Multi-Role Sales Management System</h3>
+                        <p class="project-desc">Architected and deployed a full-stack desktop application supporting
+                            three distinct roles with RBAC.</p>
+                        <ul class="project-bullets">
+                            <li>+ Multi-role: Admin, Employee, Customer with custom dashboards</li>
+                            <li>+ Normalized SQL Server database schema (orders, inventory, users)</li>
+                            <li>+ Packaged into zero-dependency standalone executable using PyInstaller</li>
+                        </ul>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">#Python</span>
+                            <span class="tech-tag">#PySide6</span>
+                            <span class="tech-tag">#SQL_Server</span>
+                            <span class="tech-tag">#PyInstaller</span>
+                            <span class="tech-tag">#ODBC</span>
+                        </div>
+                        <a href="https://github.com/aabo5/Sales_python" target="_blank" class="project-btn">[
+                            EXECUTE_RUN(GITHUB) ]</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="terminal-card project-card">
+                    <div class="card-header">
+                        <span class="card-title">PRJ_03: CAT_VS_DOG_CLASSIFIER.EXE</span>
+                        <span class="status-indicator completed">[ COMPLETED_2026 ]</span>
+                    </div>
+                    <div class="project-img-placeholder font-code-sm">
+                        <div class="ascii-art-icon">
+                            [ CNN ]===[ DEEP_LEARN ]===[ OPENCV ]
+                        </div>
+                    </div>
+                    <div class="card-body project-body">
+                        <h3 class="project-title">&gt; Cats vs Dogs Image Classification</h3>
+                        <p class="project-desc">Developed a convolutional neural network to classify animal images,
+                            focusing on model generalization.</p>
+                        <ul class="project-bullets">
+                            <li>+ Built end-to-end training/val pipeline using TensorFlow and Keras</li>
+                            <li>+ Applied image normalization, preprocessing, and data augmentation</li>
+                            <li>+ Analyzed training curves to combat overfitting &amp; optimize accuracy</li>
+                        </ul>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">#Python</span>
+                            <span class="tech-tag">#TensorFlow</span>
+                            <span class="tech-tag">#Keras</span>
+                            <span class="tech-tag">#CNN</span>
+                            <span class="tech-tag">#OpenCV</span>
+                        </div>
+                        <a href="https://github.com/aabo5/Cats-vs-Dogs-Image-Classification" target="_blank"
+                            class="project-btn">[ EXECUTE_RUN(GITHUB) ]</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="terminal-card project-card">
+                    <div class="card-header">
+                        <span class="card-title">PRJ_04: POKEMON_ENGINE.EXE</span>
+                        <span class="status-indicator completed">[ COMPLETED_2025 ]</span>
+                    </div>
+                    <div class="project-img-placeholder font-code-sm">
+                        <div class="ascii-art-icon">
+                            [ C_LANG ]===[ MEM_ALLOC ]===[ STRUCT ]
+                        </div>
+                    </div>
+                    <div class="card-body project-body">
+                        <h3 class="project-title">&gt; Pokemon Battle Engine Systems C</h3>
+                        <p class="project-desc">Implemented a turn-based battle simulation engine in C, parsing
+                            flat-file databases to construct entities.</p>
+                        <ul class="project-bullets">
+                            <li>+ Parsed and formatted structured game databases into memory</li>
+                            <li>+ Applied pointer arithmetic, manual memory, dynamic structures</li>
+                            <li>+ Structured modular codebase separating battle mechanics &amp; file I/O</li>
+                        </ul>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">#C</span>
+                            <span class="tech-tag">#Structs</span>
+                            <span class="tech-tag">#File_IO</span>
+                            <span class="tech-tag">#Dynamic_Memory</span>
+                            <span class="tech-tag">#Algorithms</span>
+                        </div>
+                        <a href="https://github.com/aabo5/C-pokemon-Project" target="_blank" class="project-btn">[
+                            EXECUTE_RUN(GITHUB) ]</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Other Projects Section -->
+        <section class="grid-section">
+            <div class="section-divider">
+                <span class="divider-label glow-sm">AUXILIARY_REPOSITORY</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <div class="other-projects-grid">
+
+                <!-- Titanic -->
+                <div class="terminal-card other-prj-card">
+                    <div class="card-header">
+                        <span class="card-title">TITANIC_PREDICT.PY</span>
+                        <span class="status-indicator font-code-sm text-secondary">2026</span>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="other-title">&gt; Titanic Survival Prediction</h4>
+                        <p class="other-desc">End-to-end ML pipeline on Kaggle dataset. Cleaning, feature engineering,
+                            and model evaluation.</p>
+                        <div class="other-tech">Python, scikit-learn, pandas, NumPy, Matplotlib</div>
+                        <a href="https://github.com/aabo5/Titanic-survival-prediction" target="_blank"
+                            class="other-link">[ SOURCE ]</a>
+                    </div>
+                </div>
+
+                <!-- Chess -->
+                <div class="terminal-card other-prj-card">
+                    <div class="card-header">
+                        <span class="card-title">CHESS_GAME.JAR</span>
+                        <span class="status-indicator font-code-sm text-secondary">2026</span>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="other-title">&gt; OOP Chess Game</h4>
+                        <p class="other-desc">Object-oriented chess application implementing legal move validations,
+                            turns, check detection, and modular hierarchies.</p>
+                        <div class="other-tech">Java, OOP, Collections, GUI</div>
+                        <a href="https://github.com/aabo5/Chess_Java" target="_blank" class="other-link">[ SOURCE ]</a>
+                    </div>
+                </div>
+
+                <!-- Go Game -->
+                <div class="terminal-card other-prj-card">
+                    <div class="card-header">
+                        <span class="card-title">GO_BOARD_GAME.JAR</span>
+                        <span class="status-indicator font-code-sm text-secondary">2026</span>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="other-title">&gt; Strategic Go Game</h4>
+                        <p class="other-desc">Strategic board game Go modeled in Java. Implemented liberty detection,
+                            group traversal, captures, and stone placement.</p>
+                        <div class="other-tech">Java, OOP, Algorithms, GUI</div>
+                        <a href="https://github.com/aabo5/Go-Game-Java" target="_blank" class="other-link">[ SOURCE
+                            ]</a>
+                    </div>
+                </div>
+
+                <!-- Hall Reservation -->
+                <div class="terminal-card other-prj-card">
+                    <div class="card-header">
+                        <span class="card-title">HALL_BOOKING.PY</span>
+                        <span class="status-indicator font-code-sm text-secondary">2025</span>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="other-title">&gt; Hall Reservation System</h4>
+                        <p class="other-desc">Python-based booking application featuring persistent file storage,
+                            reservation creation, retrieval, and cancellations.</p>
+                        <div class="other-tech">Python, OOP, File I/O</div>
+                        <a href="https://github.com/aabo5/Hall-reservation-Program-Python" target="_blank"
+                            class="other-link">[ SOURCE ]</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience & Education -->
+        <section class="grid-section grid-2-col" id="experience">
+
+            <!-- Experience -->
+            <div class="terminal-card">
+                <div class="card-header">
+                    <span class="card-title">SYSTEM_LOGS: /ROOT/EXPERIENCE.LOG</span>
+                    <div class="card-controls">
+                        <span>[ _ ]</span>
+                        <span class="close-btn">[ X ]</span>
+                    </div>
+                </div>
+                <div class="card-body log-body">
+                    <h2 class="section-title glow-sm">&gt; LEADERSHIP_AND_VOLUNTEERING</h2>
+
+                    <div class="log-entry">
+                        <div class="log-header">
+                            <span class="log-role">Event Coordinator</span>
+                            <span class="log-date">2023 - Present</span>
+                        </div>
+                        <div class="log-org">UDEF – International Student Association // Istanbul, Turkey</div>
+                        <p class="log-desc">&gt; Coordinated international student cultural exchange events for 50+
+                            attendees; managed logistics and university liaison.</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <div class="log-header">
+                            <span class="log-role">Community Organizer</span>
+                            <span class="log-date">2023 - Present</span>
+                        </div>
+                        <div class="log-org">Babi Alem Student Community // Istanbul, Turkey</div>
+                        <p class="log-desc">&gt; Led planning and execution of student-driven community projects,
+                            developing cross-cultural communication and organizational skills.</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <div class="log-header">
+                            <span class="log-role">Active Member</span>
+                            <span class="log-date">2023 - Present</span>
+                        </div>
+                        <div class="log-org">TISYA – Turkish International Student &amp; Youth Association // Istanbul,
+                            Turkey</div>
+                        <p class="log-desc">&gt; Represented international students in multicultural forums; contributed
+                            to community integration and dialogue initiatives.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="terminal-card" id="education">
+                <div class="card-header">
+                    <span class="card-title">SYSTEM_LOGS: /ROOT/EDUCATION.LOG</span>
+                    <div class="card-controls">
+                        <span>[ _ ]</span>
+                        <span class="close-btn">[ X ]</span>
+                    </div>
+                </div>
+                <div class="card-body log-body">
+                    <h2 class="section-title glow-sm">&gt; EDUCATIONAL_BACKGROUND</h2>
+
+                    <div class="log-entry">
+                        <div class="log-header">
+                            <span class="log-role">B.Sc. in Software Engineering</span>
+                            <span class="log-date">Sep. 2023 - Present</span>
+                        </div>
+                        <div class="log-org">Fatih Sultan Mehmet Vakif University // Istanbul, Turkey</div>
+                        <ul class="education-details mt-2">
+                            <li>&gt; Relevant coursework: Data Structures &amp; Algorithms, OOP, Databases, Statistics
+                                &amp; Probability, Systems Programming</li>
+                            <li>&gt; Completed 5 substantial software projects spanning ML, data analysis, full-stack
+                                desktop apps, and low-level C programming.</li>
+                            <li>&gt; Trilingual capabilities applied dynamically in international collaborations.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Stats / Visual Readout -->
+                    <div class="terminal-diag-panel mt-4">
+                        <div class="diag-header">&gt; SYSTEM_STATS</div>
+                        <div class="diag-content font-code-sm">
+                            <div class="diag-bar-row">
+                                <span>UPTIME_STABILITY:</span>
+                                <div class="progress-container">
+                                    <div class="progress-bar" style="width: 98.7%;"></div>
+                                </div>
+                                <span class="percent">98.7%</span>
+                            </div>
+                            <div class="diag-bar-row mt-2">
+                                <span>ACADEMIC_COMMIT:</span>
+                                <div class="progress-container">
+                                    <div class="progress-bar" style="width: 100.0%;"></div>
+                                </div>
+                                <span class="percent">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Interactive Terminal Simulator Section -->
+        <section class="grid-section" id="terminal">
+            <div class="terminal-card full-width interactive-terminal">
+                <div class="card-header">
+                    <span class="card-title">TERMINAL_SESSION: /ROOT/CLI.EXE</span>
+                    <div class="header-decor">
+                        <span class="sys-session-indicator">ONLINE</span>
+                    </div>
+                </div>
+                <div class="card-body terminal-history-container" id="terminal-history">
+                    <p>ALHOOT_OS [Version 1.1.0]</p>
+                    <p>(c) 2026 ALHOOT Systems. All rights reserved.</p>
+                    <p class="pt-2 text-secondary">SYSTEM DIAGNOSTICS LOADED SUCCESS.</p>
+                    <p>Type 'help' to see available commands.</p>
+                </div>
+                <div class="terminal-input-bar">
+                    <span class="terminal-prompt">abdelfatah@alhoot_os:~$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" autofocus
+                        placeholder="TYPE COMMAND HERE...">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Footer Status Bar -->
+    <footer class="sys-footer screen-flicker">
+        <div class="footer-left">
+            <span class="status-item"><span class="indicator"></span> SYS_STATUS: ACTIVE</span>
+            <span class="status-item hidden-mobile">CPU: <span id="cpu-load">12%</span></span>
+            <span class="status-item hidden-mobile">MEM: 512KB</span>
+        </div>
+        <div class="footer-center text-center">
+            <span>abdelfatah.alhoot@stu.fsm.edu.tr | +90 543 439 2543</span>
+        </div>
+        <div class="footer-right">
+            <span class="status-item">SESSION: <span id="session-timer">00:00:00</span></span>
+            <a href="#" class="top-anchor" title="Return to Top">[ ↑ ]</a>
+        </div>
+    </footer>
+
+    <!-- Logic Script -->
+    <script>
+        // --- WebGL CRT Shader Implementation ---
+        const canvas = document.getElementById('shader-canvas-crt');
+        let gl;
+        let shaderProgram;
+        let animationFrameId;
+        let isCrtOn = true;
+
+        function initWebGL() {
+            gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+            if (!gl) {
+                console.warn('WebGL not supported. CRT shader disabled.');
+                document.getElementById('crt-shader-container').style.display = 'none';
+                return;
+            }
+
+            const vsSource = `
+                attribute vec2 a_position;
+                varying vec2 v_texCoord;
+                void main() {
+                    v_texCoord = a_position * 0.5 + 0.5;
+                    gl_Position = vec4(a_position, 0.0, 1.0);
+                }
+            `;
+
+            const fsSource = `
+                precision highp float;
+                varying vec2 v_texCoord;
+                uniform float u_time;
+                uniform vec2 u_resolution;
+
+                void main() {
+                    vec2 uv = v_texCoord;
+                    
+                    // CRT Screen Curvature
+                    vec2 centered_uv = uv * 2.0 - 1.0;
+                    centered_uv *= 1.0 + pow(length(centered_uv) * 0.15, 2.0);
+                    uv = centered_uv * 0.5 + 0.5;
+
+                    // Vignette
+                    float vignette = 1.0 - length(centered_uv * 0.45);
+                    vignette = clamp(vignette, 0.0, 1.0);
+
+                    // Scanlines
+                    float scanline = sin(uv.y * u_resolution.y * 1.6) * 0.035;
+                    
+                    // Subtle Flicker
+                    float flicker = 0.008 * sin(u_time * 24.0);
+                    
+                    // Phosphor CRT color tint (Very dark emerald green hue)
+                    vec3 color = vec3(0.02, 0.04, 0.03);
+                    
+                    // Grid / RGB Mask
+                    float grid = (sin(uv.x * u_resolution.x * 2.0) + 1.0) * 0.5;
+                    color += vec3(0.0, 0.015, 0.008) * grid;
+
+                    // Composite
+                    color -= scanline;
+                    color += flicker;
+                    color *= vignette;
+
+                    // Screen mask boundaries
+                    if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) {
+                        color = vec3(0.0);
+                    }
+
+                    gl_FragColor = vec4(color, 0.35); // Render semi-transparent overlay
+                }
+            `;
+
+            // Compile shaders
+            const vs = compileShader(gl.VERTEX_SHADER, vsSource);
+            const fs = compileShader(gl.FRAGMENT_SHADER, fsSource);
+
+            shaderProgram = gl.createProgram();
+            gl.attachShader(shaderProgram, vs);
+            gl.attachShader(shaderProgram, fs);
+            gl.linkProgram(shaderProgram);
+
+            if (!gl.getProgramParameter(shaderProgram, gl.LINK_STATUS)) {
+                console.error('Unable to initialize the shader program.');
+                return;
+            }
+
+            gl.useProgram(shaderProgram);
+
+            // Set up buffer
+            const vertices = new Float32Array([
+                -1, -1,
+                1, -1,
+                -1, 1,
+                1, 1
+            ]);
+            const buffer = gl.createBuffer();
+            gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+            gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
+
+            const positionLoc = gl.getAttribLocation(shaderProgram, 'a_position');
+            gl.enableVertexAttribArray(positionLoc);
+            gl.vertexAttribPointer(positionLoc, 2, gl.FLOAT, false, 0, 0);
+
+            resizeCanvas();
+            renderLoop(0);
+        }
+
+        function compileShader(type, source) {
+            const shader = gl.createShader(type);
+            gl.shaderSource(shader, source);
+            gl.compileShader(shader);
+            if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+                console.error('Shader compile error:', gl.getShaderInfoLog(shader));
+                gl.deleteShader(shader);
+                return null;
+            }
+            return shader;
+        }
+
+        function resizeCanvas() {
+            if (!canvas || !gl) return;
+            const width = canvas.clientWidth;
+            const height = canvas.clientHeight;
+            if (canvas.width !== width || canvas.height !== height) {
+                canvas.width = width;
+                canvas.height = height;
+                gl.viewport(0, 0, width, height);
+            }
+        }
+
+        function renderLoop(time) {
+            if (!isCrtOn) return;
+            resizeCanvas();
+
+            const uTime = gl.getUniformLocation(shaderProgram, 'u_time');
+            const uRes = gl.getUniformLocation(shaderProgram, 'u_resolution');
+
+            gl.uniform1f(uTime, time * 0.001);
+            gl.uniform2f(uRes, canvas.width, canvas.height);
+
+            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+            animationFrameId = requestAnimationFrame(renderLoop);
+        }
+
+
+
+        // Initialize WebGL
+        window.addEventListener('load', () => {
+            initWebGL();
+            document.body.classList.add('crt-active');
+            typeHeroPrompt();
+        });
+        window.addEventListener('resize', resizeCanvas);
+
+
+        // --- Typing effect in Hero prompt ---
+        const heroTypingText = document.getElementById('hero-typing-text');
+        const heroPhrases = [
+            "INITIALIZING SECURITY PROTOCOLS...",
+            "DATA EXTRACTION RUNNING...",
+            "SELECT * FROM PROJECTS WHERE STATUS = 'COMPLETED';",
+            "PIXEL ENGINE ENGAGED.",
+            "WELCOME TO THE PORTFOLIO TERMINAL."
+        ];
+        let phraseIdx = 0;
+        let charIdx = 0;
+        let isDeletingHero = false;
+
+        function typeHeroPrompt() {
+            if (!heroTypingText) return;
+            const currentPhrase = heroPhrases[phraseIdx];
+            if (isDeletingHero) {
+                heroTypingText.textContent = currentPhrase.substring(0, charIdx - 1);
+                charIdx--;
+            } else {
+                heroTypingText.textContent = currentPhrase.substring(0, charIdx + 1);
+                charIdx++;
+            }
+
+            let typeSpeed = isDeletingHero ? 35 : 75;
+
+            if (!isDeletingHero && charIdx === currentPhrase.length) {
+                isDeletingHero = true;
+                typeSpeed = 2500; // Pause at end of text
+            } else if (isDeletingHero && charIdx === 0) {
+                isDeletingHero = false;
+                phraseIdx = (phraseIdx + 1) % heroPhrases.length;
+                typeSpeed = 400;
+            }
+
+            setTimeout(typeHeroPrompt, typeSpeed);
+        }
+
+
+        // --- System Clock and Session Timer ---
+        function updateClock() {
+            const clockEl = document.getElementById('system-clock');
+            if (clockEl) {
+                const now = new Date();
+                clockEl.textContent = now.toTimeString().split(' ')[0];
+            }
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        const startTime = Date.now();
+        function updateSessionTimer() {
+            const timerEl = document.getElementById('session-timer');
+            if (timerEl) {
+                const elapsedSec = Math.floor((Date.now() - startTime) / 1000);
+                const hrs = String(Math.floor(elapsedSec / 3600)).padStart(2, '0');
+                const mins = String(Math.floor((elapsedSec % 3600) / 60)).padStart(2, '0');
+                const secs = String(elapsedSec % 60).padStart(2, '0');
+                timerEl.textContent = `${hrs}:${mins}:${secs}`;
+            }
+        }
+        setInterval(updateSessionTimer, 1000);
+        updateSessionTimer();
+
+        // CPU load fluctuations
+        function updateCpuLoad() {
+            const cpuEl = document.getElementById('cpu-load');
+            if (cpuEl) {
+                const loads = [7, 12, 10, 15, 8, 11, 23, 14];
+                cpuEl.textContent = loads[Math.floor(Math.random() * loads.length)] + '%';
+            }
+        }
+        setInterval(updateCpuLoad, 4000);
+
+
+        // --- Interactive Terminal Simulator ---
+        const terminalHistory = document.getElementById('terminal-history');
+        const terminalInput = document.getElementById('terminal-input');
+
+        // Contact Sequence State Machine
+        let contactState = 0; // 0: Normal, 1: Expect Name, 2: Expect Email, 3: Expect Message
+        let contactData = { name: '', email: '', message: '' };
+
+        terminalInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const value = terminalInput.value;
+                terminalInput.value = '';
+                handleCommand(value);
+            }
+        });
+
+        // Command Click shortcuts
+        document.querySelectorAll('.sys-nav a').forEach(navLink => {
+            navLink.addEventListener('click', (e) => {
+                document.querySelectorAll('.sys-nav a').forEach(item => item.classList.remove('active'));
+                navLink.classList.add('active');
+            });
+        });
+
+        function printToHistory(text, type = '') {
+            const line = document.createElement('p');
+            if (type === 'command') {
+                line.innerHTML = `<span class="terminal-prompt">abdelfatah@alhoot_os:~$</span> <span class="uppercase">${text}</span>`;
+            } else {
+                line.className = type;
+                line.innerHTML = text;
+            }
+            terminalHistory.appendChild(line);
+            terminalHistory.scrollTop = terminalHistory.scrollHeight;
+        }
+
+        function handleCommand(cmdRaw) {
+            const cmd = cmdRaw.trim();
+
+            // Handle active Contact Form Sequence
+            if (contactState > 0) {
+                if (contactState === 1) {
+                    contactData.name = cmd;
+                    printToHistory(`&gt; NAME: ${cmd}`, 'text-highlight pl-2');
+                    contactState = 2;
+                    printToHistory('Enter your Email Address:', 'text-primary');
+                } else if (contactState === 2) {
+                    contactData.email = cmd;
+                    printToHistory(`&gt; EMAIL: ${cmd}`, 'text-highlight pl-2');
+                    contactState = 3;
+                    printToHistory('Enter your Message text:', 'text-primary');
+                } else if (contactState === 3) {
+                    contactData.message = cmd;
+                    printToHistory(`&gt; MESSAGE: ${cmd}`, 'text-highlight pl-2');
+                    printToHistory('[SENDING DATA PACKET...]');
+
+                    setTimeout(() => {
+                        printToHistory('[STATUS 200: TRANSMISSION_OK]', 'text-success');
+                        printToHistory(`[SUCCESS] Thank you ${contactData.name}! Your message is recorded (simulated). I will get back to you soon at ${contactData.email}.`, 'text-highlight');
+                        contactState = 0;
+                        contactData = { name: '', email: '', message: '' };
+                    }, 1200);
+                }
+                return;
+            }
+
+            // Normal Commands
+            if (cmd === '') return;
+            printToHistory(cmd, 'command');
+
+            const lowerCmd = cmd.toLowerCase().replace(/\s+/g, '');
+
+            switch (lowerCmd) {
+                case 'help':
+                    printToHistory('AVAILABLE_COMMANDS:', 'text-secondary');
+                    printToHistory('  <span class="text-highlight">ABOUT</span>     - Display biographical information and scroll to section.');
+                    printToHistory('  <span class="text-highlight">PROJECTS</span>  - Display list of software engineering repositories.');
+                    printToHistory('  <span class="text-highlight">EXPERIENCE</span>- Display leadership, volunteering and education records.');
+                    printToHistory('  <span class="text-highlight">CONTACT</span>   - Launch interactive script to transmit a message.');
+                    printToHistory('  <span class="text-highlight">RESUME</span>    - Open/Download the PDF Resume file.');
+                    printToHistory('  <span class="text-highlight">STATUS</span>    - View current OS status indicators.');
+                    printToHistory('  <span class="text-highlight">CLEAR</span>     - Flush the history buffer.');
+                    break;
+                case 'about':
+                    printToHistory('RETRIEVING FILE: /ROOT/ABOUT_ME.TXT...');
+                    printToHistory('&gt; Abdelfatah M. A. Alhoot. Third-year Software Engineering student. Seeking internships.');
+                    scrollAndHighlight('about');
+                    break;
+                case 'projects':
+                    printToHistory('QUERYING REPOSITORY...');
+                    printToHistory('Featured EXE:');
+                    printToHistory('  * PRJ_01: Bias News ML Classification');
+                    printToHistory('  * PRJ_02: Multi-Role Sales Management System');
+                    printToHistory('  * PRJ_03: Cats vs Dogs Image Classification');
+                    printToHistory('  * PRJ_04: Pokemon Battle Engine Systems C');
+                    scrollAndHighlight('projects');
+                    break;
+                case 'experience':
+                    printToHistory('PARSING SYSTEM LOGS...');
+                    printToHistory('  * Event Coordinator @ UDEF');
+                    printToHistory('  * Community Organizer @ Babi Alem');
+                    printToHistory('  * Active Member @ TISYA');
+                    printToHistory('  * Education: B.Sc. Software Engineering @ FSMVU (Sep 2023 - Present)');
+                    scrollAndHighlight('experience');
+                    break;
+                case 'status':
+                    printToHistory(`KERNEL: FSMVU_ALHOOT_CORE_V1.1.0`);
+                    printToHistory(`UPTIME: ${Math.floor((Date.now() - startTime) / 1000)} SECONDS`);
+                    printToHistory(`CPU: ${document.getElementById('cpu-load').textContent} | RAM: 512KB / 512KB`);
+                    printToHistory(`CRT_SHADER: ${isCrtOn ? 'LOADED_GL' : 'DISABLED'}`);
+                    break;
+                case 'resume':
+                    printToHistory('TRIGGERING PACKET DOWNLOAD: resume.pdf');
+                    const link = document.createElement('a');
+                    link.href = 'resume/resume.pdf';
+                    link.download = 'resume.pdf';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    break;
+                case 'contact':
+                    contactState = 1;
+                    printToHistory('INITIALIZING SECURE MESSAGE SEQUENCE...', 'text-secondary');
+                    printToHistory('Enter your Name:', 'text-primary');
+                    break;
+                case 'clear':
+                    terminalHistory.innerHTML = '';
+                    break;
+                default:
+                    printToHistory(`ERROR: COMMAND '${cmd.toUpperCase()}' NOT FOUND. TYPE 'HELP' FOR SYSTEM DIRECTORY.`, 'text-error');
+            }
+        }
+
+        function scrollAndHighlight(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth' });
+
+                // Add temporary glow highlight
+                const card = el.querySelector('.terminal-card');
+                if (card) {
+                    card.classList.add('highlight-flash');
+                    setTimeout(() => card.classList.remove('highlight-flash'), 1500);
+                }
+            }
+        }
+
+        // Close button mock interactions
+        document.querySelectorAll('.close-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const card = btn.closest('.terminal-card');
+                if (card) {
+                    card.style.opacity = '0';
+                    card.style.pointerEvents = 'none';
+                    printToHistory(`[WARNING] Container closed by user session. Type 'clear' or refresh to restore.`, 'text-error');
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 500);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
