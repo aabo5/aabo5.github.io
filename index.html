@@ -15,39 +15,12 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:ital,wght@0,300..800;1,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
-
-    <!-- WebGL CRT Shader Canvas -->
-    <div id="crt-shader-container" class="crt-overlay-wrapper pointer-events-none">
-        <canvas id="shader-canvas-crt"></canvas>
-    </div>
-
-    <div class="crt-static-overlay pointer-events-none"></div>
-
-    <!-- Top Navigation Bar -->
-    <header class="sys-header screen-flicker">
-        <div class="header-left">
-            <span class="sys-logo glow-sm">&gt; ABDELFATAH_PORTFOLIO_V1.1</span>
-        </div>
-        <nav class="sys-nav">
-            <a href="#about" class="nav-item">[ ABOUT ME ]</a>
-            <a href="#projects" class="nav-item">[ PROJECTS ]</a>
-            <a href="#experience" class="nav-item">[ EXPERIENCE ]</a>
-            <a href="#terminal" class="nav-item active">[ TERMINAL ]</a>
-        </nav>
-        <div class="header-right">
-            <a href="resume/resume.pdf" download class="ctrl-btn download-btn">[ DOWNLOAD_CV ]</a>
-            <span class="sys-clock">
-                <i class="far fa-clock"></i>
-                <span id="system-clock">00:00:00</span>
-            </span>
-        </div>
-    </header>
 
     <!-- Main Console Canvas -->
     <main class="page-layout">
@@ -55,14 +28,12 @@
         <!-- Hero Section -->
         <section class="hero-section text-center">
             <pre class="ascii-logo glow-sm">
-
-   ░███    ░████████   ░███████   ░██████████ ░██         ░██████████   ░███    ░██████████   ░███    ░██     ░██       ░███    ░██         ░██     ░██   ░██████     ░██████   ░██████████
-  ░██░██   ░██    ░██  ░██   ░██  ░██         ░██         ░██          ░██░██       ░██      ░██░██   ░██     ░██      ░██░██   ░██         ░██     ░██  ░██   ░██   ░██   ░██      ░██    
- ░██  ░██  ░██    ░██  ░██    ░██ ░██         ░██         ░██         ░██  ░██      ░██     ░██  ░██  ░██     ░██     ░██  ░██  ░██         ░██     ░██ ░██     ░██ ░██     ░██     ░██    
-░█████████ ░████████   ░██    ░██ ░█████████  ░██         ░█████████ ░█████████     ░██    ░█████████ ░██████████    ░█████████ ░██         ░██████████ ░██     ░██ ░██     ░██     ░██    
-░██    ░██ ░██     ░██ ░██    ░██ ░██         ░██         ░██        ░██    ░██     ░██    ░██    ░██ ░██     ░██    ░██    ░██ ░██         ░██     ░██ ░██     ░██ ░██     ░██     ░██    
-░██    ░██ ░██     ░██ ░██   ░██  ░██         ░██         ░██        ░██    ░██     ░██    ░██    ░██ ░██     ░██    ░██    ░██ ░██         ░██     ░██  ░██   ░██   ░██   ░██      ░██    
-░██    ░██ ░█████████  ░███████   ░██████████ ░██████████ ░██        ░██    ░██     ░██    ░██    ░██ ░██     ░██    ░██    ░██ ░██████████ ░██     ░██   ░██████     ░██████       ░██    
+ █████╗ ██████╗ ██████╗ ███████╗██╗     ███████╗ █████╗ ████████╗ █████╗ ██╗  ██╗     █████╗ ██╗     ██╗  ██╗ ██████╗  ██████╗ ████████╗
+██╔══██╗██╔══██╗██╔══██╗██╔════╝██║     ██╔════╝██╔══██╗╚══██╔══╝██╔══██╗██║  ██║    ██╔══██╗██║     ██║  ██║██╔═══██╗██╔═══██╗╚══██╔══╝
+███████║██████╔╝██║  ██║█████╗  ██║     █████╗  ███████║   ██║   ███████║███████║    ███████║██║     ███████║██║   ██║██║   ██║   ██║   
+██╔══██║██╔══██╗██║  ██║██╔══╝  ██║     ██╔══╝  ██╔══██║   ██║   ██╔══██║██╔══██║    ██╔══██║██║     ██╔══██║██║   ██║██║   ██║   ██║   
+██║  ██║██████╔╝██████╔╝███████╗███████╗██║     ██║  ██║   ██║   ██║  ██║██║  ██║    ██║  ██║███████╗██║  ██║╚██████╔╝╚██████╔╝   ██║   
+╚═╝  ╚═╝╚═════╝ ╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝    ╚═╝   
                                                                                                                                                                                            
                                                                                                                                                                                            
                                                                                                                                                                                            
@@ -248,31 +219,18 @@
                 <div class="terminal-card project-card">
                     <div class="card-header">
                         <span class="card-title">PRJ_01: BIAS_NEWS_DETECTOR.EXE</span>
-                        <span class="status-indicator completed">[ COMPLETED_2025 ]</span>
-                    </div>
-                    <div class="project-img-placeholder font-code-sm">
-                        <div class="ascii-art-icon">
-                            [ ML ]===[ NLP ]===[ BIAS ]
-                        </div>
+                        <span class="status-indicator completed">[ 2025 ]</span>
                     </div>
                     <div class="card-body project-body">
                         <h3 class="project-title">&gt; Bias Detection in News ML Classification</h3>
-                        <p class="project-desc">Engineered a machine learning pipeline to classify political bias in
-                            news articles using NLP preprocessing.</p>
-                        <ul class="project-bullets">
-                            <li>+ Preprocessing: tokenization, TF-IDF vectorization</li>
-                            <li>+ Trained multiple classifiers using scikit-learn on structured datasets</li>
-                            <li>+ Documented methodology in Jupyter Notebooks for transparency</li>
-                        </ul>
+                        <p class="project-desc">Engineered a machine learning pipeline using NLP tokenization and TF-IDF preprocessing to classify political bias in news articles.</p>
                         <div class="project-tech-stack">
                             <span class="tech-tag">#Python</span>
                             <span class="tech-tag">#scikit-learn</span>
                             <span class="tech-tag">#NLP</span>
                             <span class="tech-tag">#pandas</span>
-                            <span class="tech-tag">#Jupyter</span>
                         </div>
-                        <a href="https://github.com/aabo5/Bias-News-Detection" target="_blank" class="project-btn">[
-                            EXECUTE_RUN(GITHUB) ]</a>
+                        <a href="https://github.com/aabo5/Bias-News-Detection" target="_blank" class="project-btn">[ VIEW_REPOSITORY ]</a>
                     </div>
                 </div>
 
@@ -280,31 +238,18 @@
                 <div class="terminal-card project-card">
                     <div class="card-header">
                         <span class="card-title">PRJ_02: SALES_MANAGEMENT_SYS.EXE</span>
-                        <span class="status-indicator completed">[ COMPLETED_2025 ]</span>
-                    </div>
-                    <div class="project-img-placeholder font-code-sm">
-                        <div class="ascii-art-icon">
-                            [ SQL ]===[ DB_NORMAL ]===[ PYSIDE6 ]
-                        </div>
+                        <span class="status-indicator completed">[ 2025 ]</span>
                     </div>
                     <div class="card-body project-body">
                         <h3 class="project-title">&gt; Multi-Role Sales Management System</h3>
-                        <p class="project-desc">Architected and deployed a full-stack desktop application supporting
-                            three distinct roles with RBAC.</p>
-                        <ul class="project-bullets">
-                            <li>+ Multi-role: Admin, Employee, Customer with custom dashboards</li>
-                            <li>+ Normalized SQL Server database schema (orders, inventory, users)</li>
-                            <li>+ Packaged into zero-dependency standalone executable using PyInstaller</li>
-                        </ul>
+                        <p class="project-desc">Architected and deployed a full-stack desktop app supporting RBAC (Admin, Employee, Customer) with a normalized SQL Server database.</p>
                         <div class="project-tech-stack">
                             <span class="tech-tag">#Python</span>
                             <span class="tech-tag">#PySide6</span>
                             <span class="tech-tag">#SQL_Server</span>
                             <span class="tech-tag">#PyInstaller</span>
-                            <span class="tech-tag">#ODBC</span>
                         </div>
-                        <a href="https://github.com/aabo5/Sales_python" target="_blank" class="project-btn">[
-                            EXECUTE_RUN(GITHUB) ]</a>
+                        <a href="https://github.com/aabo5/Sales_python" target="_blank" class="project-btn">[ VIEW_REPOSITORY ]</a>
                     </div>
                 </div>
 
@@ -312,31 +257,18 @@
                 <div class="terminal-card project-card">
                     <div class="card-header">
                         <span class="card-title">PRJ_03: CAT_VS_DOG_CLASSIFIER.EXE</span>
-                        <span class="status-indicator completed">[ COMPLETED_2026 ]</span>
-                    </div>
-                    <div class="project-img-placeholder font-code-sm">
-                        <div class="ascii-art-icon">
-                            [ CNN ]===[ DEEP_LEARN ]===[ OPENCV ]
-                        </div>
+                        <span class="status-indicator completed">[ 2026 ]</span>
                     </div>
                     <div class="card-body project-body">
                         <h3 class="project-title">&gt; Cats vs Dogs Image Classification</h3>
-                        <p class="project-desc">Developed a convolutional neural network to classify animal images,
-                            focusing on model generalization.</p>
-                        <ul class="project-bullets">
-                            <li>+ Built end-to-end training/val pipeline using TensorFlow and Keras</li>
-                            <li>+ Applied image normalization, preprocessing, and data augmentation</li>
-                            <li>+ Analyzed training curves to combat overfitting &amp; optimize accuracy</li>
-                        </ul>
+                        <p class="project-desc">Developed a convolutional neural network with TensorFlow/Keras, applying image normalization and data augmentation for high accuracy.</p>
                         <div class="project-tech-stack">
                             <span class="tech-tag">#Python</span>
                             <span class="tech-tag">#TensorFlow</span>
                             <span class="tech-tag">#Keras</span>
-                            <span class="tech-tag">#CNN</span>
                             <span class="tech-tag">#OpenCV</span>
                         </div>
-                        <a href="https://github.com/aabo5/Cats-vs-Dogs-Image-Classification" target="_blank"
-                            class="project-btn">[ EXECUTE_RUN(GITHUB) ]</a>
+                        <a href="https://github.com/aabo5/Cats-vs-Dogs-Image-Classification" target="_blank" class="project-btn">[ VIEW_REPOSITORY ]</a>
                     </div>
                 </div>
 
@@ -344,31 +276,18 @@
                 <div class="terminal-card project-card">
                     <div class="card-header">
                         <span class="card-title">PRJ_04: POKEMON_ENGINE.EXE</span>
-                        <span class="status-indicator completed">[ COMPLETED_2025 ]</span>
-                    </div>
-                    <div class="project-img-placeholder font-code-sm">
-                        <div class="ascii-art-icon">
-                            [ C_LANG ]===[ MEM_ALLOC ]===[ STRUCT ]
-                        </div>
+                        <span class="status-indicator completed">[ 2025 ]</span>
                     </div>
                     <div class="card-body project-body">
                         <h3 class="project-title">&gt; Pokemon Battle Engine Systems C</h3>
-                        <p class="project-desc">Implemented a turn-based battle simulation engine in C, parsing
-                            flat-file databases to construct entities.</p>
-                        <ul class="project-bullets">
-                            <li>+ Parsed and formatted structured game databases into memory</li>
-                            <li>+ Applied pointer arithmetic, manual memory, dynamic structures</li>
-                            <li>+ Structured modular codebase separating battle mechanics &amp; file I/O</li>
-                        </ul>
+                        <p class="project-desc">Implemented a turn-based battle simulation engine in C, parsing flat-file databases into dynamic structures using pointer arithmetic.</p>
                         <div class="project-tech-stack">
                             <span class="tech-tag">#C</span>
                             <span class="tech-tag">#Structs</span>
                             <span class="tech-tag">#File_IO</span>
-                            <span class="tech-tag">#Dynamic_Memory</span>
-                            <span class="tech-tag">#Algorithms</span>
+                            <span class="tech-tag">#Memory</span>
                         </div>
-                        <a href="https://github.com/aabo5/C-pokemon-Project" target="_blank" class="project-btn">[
-                            EXECUTE_RUN(GITHUB) ]</a>
+                        <a href="https://github.com/aabo5/C-pokemon-Project" target="_blank" class="project-btn">[ VIEW_REPOSITORY ]</a>
                     </div>
                 </div>
 
@@ -575,174 +494,11 @@
 
     </main>
 
-    <!-- Bottom Footer Status Bar -->
-    <footer class="sys-footer screen-flicker">
-        <div class="footer-left">
-            <span class="status-item"><span class="indicator"></span> SYS_STATUS: ACTIVE</span>
-            <span class="status-item hidden-mobile">CPU: <span id="cpu-load">12%</span></span>
-            <span class="status-item hidden-mobile">MEM: 512KB</span>
-        </div>
-        <div class="footer-center text-center">
-            <span>abdelfatah.alhoot@stu.fsm.edu.tr | +90 543 439 2543</span>
-        </div>
-        <div class="footer-right">
-            <span class="status-item">SESSION: <span id="session-timer">00:00:00</span></span>
-            <a href="#" class="top-anchor" title="Return to Top">[ ↑ ]</a>
-        </div>
-    </footer>
-
     <!-- Logic Script -->
     <script>
-        // --- WebGL CRT Shader Implementation ---
-        const canvas = document.getElementById('shader-canvas-crt');
-        let gl;
-        let shaderProgram;
-        let animationFrameId;
-        let isCrtOn = true;
-
-        function initWebGL() {
-            gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
-            if (!gl) {
-                console.warn('WebGL not supported. CRT shader disabled.');
-                document.getElementById('crt-shader-container').style.display = 'none';
-                return;
-            }
-
-            const vsSource = `
-                attribute vec2 a_position;
-                varying vec2 v_texCoord;
-                void main() {
-                    v_texCoord = a_position * 0.5 + 0.5;
-                    gl_Position = vec4(a_position, 0.0, 1.0);
-                }
-            `;
-
-            const fsSource = `
-                precision highp float;
-                varying vec2 v_texCoord;
-                uniform float u_time;
-                uniform vec2 u_resolution;
-
-                void main() {
-                    vec2 uv = v_texCoord;
-                    
-                    // CRT Screen Curvature
-                    vec2 centered_uv = uv * 2.0 - 1.0;
-                    centered_uv *= 1.0 + pow(length(centered_uv) * 0.15, 2.0);
-                    uv = centered_uv * 0.5 + 0.5;
-
-                    // Vignette
-                    float vignette = 1.0 - length(centered_uv * 0.45);
-                    vignette = clamp(vignette, 0.0, 1.0);
-
-                    // Scanlines
-                    float scanline = sin(uv.y * u_resolution.y * 1.6) * 0.035;
-                    
-                    // Subtle Flicker
-                    float flicker = 0.008 * sin(u_time * 24.0);
-                    
-                    // Phosphor CRT color tint (Very dark emerald green hue)
-                    vec3 color = vec3(0.02, 0.04, 0.03);
-                    
-                    // Grid / RGB Mask
-                    float grid = (sin(uv.x * u_resolution.x * 2.0) + 1.0) * 0.5;
-                    color += vec3(0.0, 0.015, 0.008) * grid;
-
-                    // Composite
-                    color -= scanline;
-                    color += flicker;
-                    color *= vignette;
-
-                    // Screen mask boundaries
-                    if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) {
-                        color = vec3(0.0);
-                    }
-
-                    gl_FragColor = vec4(color, 0.35); // Render semi-transparent overlay
-                }
-            `;
-
-            // Compile shaders
-            const vs = compileShader(gl.VERTEX_SHADER, vsSource);
-            const fs = compileShader(gl.FRAGMENT_SHADER, fsSource);
-
-            shaderProgram = gl.createProgram();
-            gl.attachShader(shaderProgram, vs);
-            gl.attachShader(shaderProgram, fs);
-            gl.linkProgram(shaderProgram);
-
-            if (!gl.getProgramParameter(shaderProgram, gl.LINK_STATUS)) {
-                console.error('Unable to initialize the shader program.');
-                return;
-            }
-
-            gl.useProgram(shaderProgram);
-
-            // Set up buffer
-            const vertices = new Float32Array([
-                -1, -1,
-                1, -1,
-                -1, 1,
-                1, 1
-            ]);
-            const buffer = gl.createBuffer();
-            gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-            gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
-
-            const positionLoc = gl.getAttribLocation(shaderProgram, 'a_position');
-            gl.enableVertexAttribArray(positionLoc);
-            gl.vertexAttribPointer(positionLoc, 2, gl.FLOAT, false, 0, 0);
-
-            resizeCanvas();
-            renderLoop(0);
-        }
-
-        function compileShader(type, source) {
-            const shader = gl.createShader(type);
-            gl.shaderSource(shader, source);
-            gl.compileShader(shader);
-            if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
-                console.error('Shader compile error:', gl.getShaderInfoLog(shader));
-                gl.deleteShader(shader);
-                return null;
-            }
-            return shader;
-        }
-
-        function resizeCanvas() {
-            if (!canvas || !gl) return;
-            const width = canvas.clientWidth;
-            const height = canvas.clientHeight;
-            if (canvas.width !== width || canvas.height !== height) {
-                canvas.width = width;
-                canvas.height = height;
-                gl.viewport(0, 0, width, height);
-            }
-        }
-
-        function renderLoop(time) {
-            if (!isCrtOn) return;
-            resizeCanvas();
-
-            const uTime = gl.getUniformLocation(shaderProgram, 'u_time');
-            const uRes = gl.getUniformLocation(shaderProgram, 'u_resolution');
-
-            gl.uniform1f(uTime, time * 0.001);
-            gl.uniform2f(uRes, canvas.width, canvas.height);
-
-            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-            animationFrameId = requestAnimationFrame(renderLoop);
-        }
-
-
-
-        // Initialize WebGL
         window.addEventListener('load', () => {
-            initWebGL();
-            document.body.classList.add('crt-active');
             typeHeroPrompt();
         });
-        window.addEventListener('resize', resizeCanvas);
 
 
         // --- Typing effect in Hero prompt ---
@@ -981,6 +737,41 @@
                 }
             });
         });
+
+        // --- IntersectionObserver Scroll Reveal ---
+        const observerOptions = {
+            threshold: 0.08,
+            rootMargin: '0px 0px -40px 0px'
+        };
+
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.terminal-card, .grid-section, .hero-section').forEach(el => {
+            el.classList.add('reveal-on-scroll');
+            revealObserver.observe(el);
+        });
+
+        // --- Palette Theme Toggle Handler ---
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        if (themeBtn) {
+            themeBtn.addEventListener('click', () => {
+                const htmlEl = document.documentElement;
+                if (htmlEl.classList.contains('dark')) {
+                    htmlEl.classList.remove('dark');
+                    themeBtn.textContent = '[ MODE: BONE ]';
+                } else {
+                    htmlEl.classList.add('dark');
+                    themeBtn.textContent = '[ MODE: CHARCOAL ]';
+                }
+            });
+        }
     </script>
 </body>
 
