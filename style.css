@@ -155,7 +155,7 @@ body::before {
 
 /* ASCII Logo in Hero - UNTOUCHED 100% PRESERVED IN HTML */
 .ascii-logo {
-    font-family: var(--font-retro) !important;
+    font-family: monospace !important;
     font-size: clamp(3px, 0.78vw, 9.5px);
     line-height: 1.1;
     white-space: pre;
